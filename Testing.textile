@@ -1,1 +1,0 @@
-Wiki is for describing the repository. User can create multiple wiki page. There is a default page always.
